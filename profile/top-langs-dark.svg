@@ -1,0 +1,48 @@
+<svg width="350" height="195" viewBox="0 0 350 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages">
+  <title>Top Languages</title>
+  <desc>Python 44.3%, HTML 31.9%, Go 8.1%, JavaScript 8.0%, TypeScript 7.7%</desc>
+  <style>
+    .header { font: 600 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #58b4ff; }
+    .lang-name { font: 500 12.2px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .lang-pct { font: 500 11.5px ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; fill: #8b949e; }
+    .note { font: 400 10px ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; fill: #8b949e; }
+  </style>
+  <rect x="0.75" y="0.75" width="348.5" height="193.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="25" y="36" class="header">Top Languages</text>
+  <g transform="translate(25, 58)">
+    <defs>
+      <mask id="tl-mask-dark">
+        <rect x="0" y="0" width="300" height="9" rx="4.5" fill="#ffffff"/>
+      </mask>
+    </defs>
+    <rect x="0" y="0" width="300" height="9" rx="4.5" fill="#262c36"/>
+      <rect mask="url(#tl-mask-dark)" x="0.00" y="0" width="132.90" height="9" fill="#3572A5"/>
+      <rect mask="url(#tl-mask-dark)" x="132.90" y="0" width="95.70" height="9" fill="#e34c26"/>
+      <rect mask="url(#tl-mask-dark)" x="228.60" y="0" width="24.30" height="9" fill="#00ADD8"/>
+      <rect mask="url(#tl-mask-dark)" x="252.90" y="0" width="24.00" height="9" fill="#f1e05a"/>
+      <rect mask="url(#tl-mask-dark)" x="276.90" y="0" width="23.10" height="9" fill="#3178c6"/>
+    <g transform="translate(0, 28)">
+      <g transform="translate(0, 0)">
+        <circle cx="5" cy="7" r="4.8" fill="#3572A5"/>
+        <text x="16" y="11" class="lang-name">Python <tspan class="lang-pct">44.3%</tspan></text>
+      </g>
+      <g transform="translate(0, 26)">
+        <circle cx="5" cy="7" r="4.8" fill="#e34c26"/>
+        <text x="16" y="11" class="lang-name">HTML <tspan class="lang-pct">31.9%</tspan></text>
+      </g>
+      <g transform="translate(0, 52)">
+        <circle cx="5" cy="7" r="4.8" fill="#00ADD8"/>
+        <text x="16" y="11" class="lang-name">Go <tspan class="lang-pct">8.1%</tspan></text>
+      </g>
+      <g transform="translate(160, 0)">
+        <circle cx="5" cy="7" r="4.8" fill="#f1e05a"/>
+        <text x="16" y="11" class="lang-name">JavaScript <tspan class="lang-pct">8.0%</tspan></text>
+      </g>
+      <g transform="translate(160, 26)">
+        <circle cx="5" cy="7" r="4.8" fill="#3178c6"/>
+        <text x="16" y="11" class="lang-name">TypeScript <tspan class="lang-pct">7.7%</tspan></text>
+      </g>
+    </g>
+  </g>
+  <text x="25" y="176" class="note">Excludes Jupyter Notebook archives</text>
+</svg>

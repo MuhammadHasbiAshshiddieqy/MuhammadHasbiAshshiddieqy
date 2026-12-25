@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Core Focus Areas">
+  <defs>
+    <clipPath id="fc-sec-light"><rect x="1" y="2" width="283" height="176" rx="14"/></clipPath>
+    <clipPath id="fc-cp-light"><rect x="306" y="2" width="283" height="176" rx="14"/></clipPath>
+    <clipPath id="fc-be-light"><rect x="611" y="2" width="283" height="176" rx="14"/></clipPath>
+    <clipPath id="fc-ok-light"><rect x="916" y="2" width="283" height="176" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <!-- Agentic Cybersecurity -->
+  <g clip-path="url(#fc-sec-light)">
+    <rect x="1" y="2" width="283" height="176" rx="14" fill="#f6f8fa"/>
+    <rect x="1" y="2" width="283" height="3.5" fill="#0969da"/>
+  </g>
+  <rect x="1" y="2" width="283" height="176" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+  <rect x="21" y="22" width="36" height="36" rx="9" fill="rgba(9,105,218,0.09)" stroke="rgba(9,105,218,0.28)" stroke-width="1"/>
+  <g transform="translate(30, 31)" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1.5 15.5 4v4.8c0 4.2-2.9 7.1-6.5 8.2-3.6-1.1-6.5-4-6.5-8.2V4L9 1.5Z"/><path d="m6.2 9.2 2 2 3.8-3.8"/>
+  </g>
+  <text x="21" y="80" class="sans" font-size="14.5" font-weight="700" fill="#1f2328">Agentic Cybersecurity</text>
+  <text x="21" y="102" class="sans" font-size="12" fill="#59636e">Autonomous pentesting, attack-path</text>
+  <text x="21" y="120" class="sans" font-size="12" fill="#59636e">mapping &amp; vulnerability validation</text>
+  <rect x="21" y="138" width="243" height="25" rx="6" fill="#eaeef2" stroke="#e1e6ec" stroke-width="1"/>
+  <text x="142.5" y="154.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#0969da">VyPr AI · OSV · Red/Blue</text>
+  <!-- AI Control Planes -->
+  <g clip-path="url(#fc-cp-light)">
+    <rect x="306" y="2" width="283" height="176" rx="14" fill="#f6f8fa"/>
+    <rect x="306" y="2" width="283" height="3.5" fill="#0f766e"/>
+  </g>
+  <rect x="306" y="2" width="283" height="176" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+  <rect x="326" y="22" width="36" height="36" rx="9" fill="rgba(15,118,110,0.09)" stroke="rgba(15,118,110,0.28)" stroke-width="1"/>
+  <g transform="translate(335, 31)" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="4" r="2.2"/><circle cx="4" cy="14" r="2.2"/><circle cx="14" cy="14" r="2.2"/><path d="M9 6.2V9.5M9 9.5 5.2 12.2M9 9.5l3.8 2.7"/>
+  </g>
+  <text x="326" y="80" class="sans" font-size="14.5" font-weight="700" fill="#1f2328">AI Control Planes</text>
+  <text x="326" y="102" class="sans" font-size="12" fill="#59636e">Policy-before-dispatch, approval</text>
+  <text x="326" y="120" class="sans" font-size="12" fill="#59636e">gates &amp; immutable audit evidence</text>
+  <rect x="326" y="138" width="243" height="25" rx="6" fill="#eaeef2" stroke="#e1e6ec" stroke-width="1"/>
+  <text x="447.5" y="154.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#0f766e">OpenCLAWN · Guardrails · MCP</text>
+  <!-- Scalable Backends -->
+  <g clip-path="url(#fc-be-light)">
+    <rect x="611" y="2" width="283" height="176" rx="14" fill="#f6f8fa"/>
+    <rect x="611" y="2" width="283" height="3.5" fill="#6d28d9"/>
+  </g>
+  <rect x="611" y="2" width="283" height="176" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+  <rect x="631" y="22" width="36" height="36" rx="9" fill="rgba(109,40,217,0.08)" stroke="rgba(109,40,217,0.26)" stroke-width="1"/>
+  <g transform="translate(640, 31)" fill="none" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2.5" width="14" height="5" rx="1.4"/><rect x="2" y="10.5" width="14" height="5" rx="1.4"/><circle cx="5" cy="5" r="0.8" fill="#6d28d9" stroke="none"/><circle cx="5" cy="13" r="0.8" fill="#6d28d9" stroke="none"/>
+  </g>
+  <text x="631" y="80" class="sans" font-size="14.5" font-weight="700" fill="#1f2328">Scalable Backends</text>
+  <text x="631" y="102" class="sans" font-size="12" fill="#59636e">Distributed Go &amp; Python services,</text>
+  <text x="631" y="120" class="sans" font-size="12" fill="#59636e">hybrid RAG, caching &amp; async queues</text>
+  <rect x="631" y="138" width="243" height="25" rx="6" fill="#eaeef2" stroke="#e1e6ec" stroke-width="1"/>
+  <text x="752.5" y="154.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#6d28d9">pgvector · Redis · RabbitMQ</text>
+  <!-- Open Knowledge -->
+  <g clip-path="url(#fc-ok-light)">
+    <rect x="916" y="2" width="283" height="176" rx="14" fill="#f6f8fa"/>
+    <rect x="916" y="2" width="283" height="3.5" fill="#b45309"/>
+  </g>
+  <rect x="916" y="2" width="283" height="176" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+  <rect x="936" y="22" width="36" height="36" rx="9" fill="rgba(180,83,9,0.09)" stroke="rgba(180,83,9,0.26)" stroke-width="1"/>
+  <g transform="translate(945, 31)" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 3.5h4.8a2.2 2.2 0 0 1 2.2 2.2v9.5A1.8 1.8 0 0 0 7.2 13.5H2Z"/><path d="M16 3.5h-4.8A2.2 2.2 0 0 0 9 5.7v9.5a1.8 1.8 0 0 1 1.8-1.7H16Z"/>
+  </g>
+  <text x="936" y="80" class="sans" font-size="14.5" font-weight="700" fill="#1f2328">Open Knowledge</text>
+  <text x="936" y="102" class="sans" font-size="12" fill="#59636e">9 AI &amp; Cyber curricula, free A–Z</text>
+  <text x="936" y="120" class="sans" font-size="12" fill="#59636e">e-book &amp; hands-on workshops</text>
+  <rect x="936" y="138" width="243" height="25" rx="6" fill="#eaeef2" stroke="#e1e6ec" stroke-width="1"/>
+  <text x="1057.5" y="154.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#b45309">Principal Tech Sage · ID/EN</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Open to AI security architecture, open-source collaboration, and technical workshops">
+  <defs>
+    <clipPath id="ft-clip-light">
+      <rect x="1" y="1" width="1198" height="82" rx="14"/>
+    </clipPath>
+    <linearGradient id="ft-accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#ft-clip-light)">
+    <rect x="1" y="1" width="1198" height="82" rx="14" fill="#f6f8fa"/>
+    <rect x="1" y="1" width="1198" height="2.5" fill="url(#ft-accent-light)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="82" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.1"/>
+
+  <!-- Left Content -->
+  <path d="M36 28 L42 34 L36 40 L30 34 Z" fill="none" stroke="#0969da" stroke-width="1.4"/>
+  <circle cx="36" cy="34" r="1.6" fill="#0f766e"/>
+  <text x="52" y="38.5" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">Open to AI security architecture, open-source collaboration &amp; technical workshops</text>
+  <text x="52" y="59" class="sans" font-size="12" fill="#59636e">Principal Tech Sage  &#xB7;  Building governance-native AI &amp; security systems in public</text>
+
+  <!-- Right Metadata -->
+  <text x="1164" y="38.5" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#0969da">muhammadhasbiashshiddieqy.github.io</text>
+  <text x="1164" y="59" text-anchor="end" class="mono" font-size="11" fill="#59636e">Indonesia  &#xB7;  UTC+7</text>
+</svg>
