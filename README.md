@@ -10,9 +10,6 @@
   <a href="https://muhammadhasbiashshiddieqy.github.io/"><img src="https://img.shields.io/badge/Principal_Tech_Sage-58b4ff?style=for-the-badge&logo=gitbook&logoColor=58b4ff&labelColor=161b22" alt="Principal Tech Sage" /></a>
   <a href="https://www.linkedin.com/in/muhammadhasbiashshiddieqy/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YjRmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=161b22" alt="LinkedIn" /></a>
   <a href="https://hsbdeveloper97.medium.com"><img src="https://img.shields.io/badge/Medium-4ec9b0?style=for-the-badge&logo=medium&logoColor=4ec9b0&labelColor=161b22" alt="Medium" /></a>
-  <a href="https://x.com/MuhammadHasbiA"><img src="https://img.shields.io/badge/X-30363d?style=for-the-badge&logo=x&logoColor=e6edf3&labelColor=161b22" alt="X" /></a>
-  <a href="https://linktr.ee/MuhammadHasbiAshshiddieqy"><img src="https://img.shields.io/badge/Linktree-73d98b?style=for-the-badge&logo=linktree&logoColor=73d98b&labelColor=161b22" alt="Linktree" /></a>
-  <a href="mailto:hsbdeveloper97@gmail.com"><img src="https://img.shields.io/badge/Email-d2a8ff?style=for-the-badge&logo=gmail&logoColor=d2a8ff&labelColor=161b22" alt="Email" /></a>
 </p>
 
 <picture>
